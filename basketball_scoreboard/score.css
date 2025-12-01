@@ -1,0 +1,40 @@
+body{
+    background-color:rgb(3, 3, 99);
+    color: white;
+    
+
+
+}
+.container{
+    display:flex;
+    justify-content:space-around;
+    font-size:xx-large;
+    font-family: 'Digital-7', sans-serif;
+    
+
+}
+.column{
+    text-align:center;
+}
+
+#home,#guest{
+    display:flex;
+    color:red;
+    background-color: black;
+    justify-content: space-around;
+    margin:2px;
+    padding:5px 80px ;
+    font-size: 150px;
+    
+
+}
+.btn1{
+    justify-content: space-around;
+    text-align: center;
+    border: solid 2px white;
+    color: white;
+    border-radius:3px;
+    padding:2px auto;
+    background: transparent;
+    font-family: 'Digital-7', sans-serif;
+}
